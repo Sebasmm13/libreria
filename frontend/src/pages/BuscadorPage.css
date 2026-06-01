@@ -1,0 +1,234 @@
+.buscador-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 800px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.buscador-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.buscador-header h2 {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: 1.5rem;
+}
+
+.buscador-form {
+  padding: 30px;
+}
+
+.buscador-instruccion {
+  margin-bottom: 20px;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.buscador-input-group {
+  display: flex;
+  gap: 12px;
+}
+
+.buscador-input-group .form-input {
+  flex: 1;
+  font-size: 1.1rem;
+  padding: 12px 16px;
+}
+
+.buscador-input-group .btn {
+  padding: 0 24px;
+  font-size: 1rem;
+}
+
+.producto-resultado {
+  display: flex;
+  gap: 24px;
+  padding: 32px;
+}
+
+.producto-icono {
+  width: 80px;
+  height: 80px;
+  border-radius: 16px;
+  background: var(--accent-light);
+  color: var(--accent-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  flex-shrink: 0;
+}
+
+.producto-info {
+  flex: 1;
+}
+
+.producto-info h3 {
+  font-size: 1.8rem;
+  margin-bottom: 4px;
+  color: var(--text-primary);
+}
+
+.producto-autor {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.producto-codigo {
+  font-family: monospace;
+  background: #f1f5f9;
+  padding: 4px 8px;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 24px;
+  font-size: 0.9rem;
+}
+
+.producto-detalles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  background: #f8fafc;
+  padding: 16px;
+  border-radius: var(--border-radius);
+  border: 1px solid var(--border-color);
+}
+
+.detalle-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.detalle-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.detalle-valor {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.producto-descripcion h4 {
+  font-size: 1rem;
+  margin-bottom: 8px;
+  color: var(--text-primary);
+}
+
+.producto-resultado-header {
+  margin-bottom: 24px;
+  width: 100%;
+}
+
+.producto-detalle-body {
+  display: flex;
+  gap: 24px;
+}
+
+@media (max-width: 640px) {
+  .producto-detalle-body {
+    flex-direction: column;
+  }
+}
+
+/* ============================
+   Catálogo y Filtros
+   ============================ */
+
+.catalogo-seccion h3, .resultados-seccion h3 {
+  color: var(--text-primary);
+  margin-bottom: 16px;
+  font-size: 1.4rem;
+}
+
+.genero-filtros {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.btn-filtro {
+  background: white;
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.btn-filtro:hover {
+  background: #f1f5f9;
+}
+
+.btn-filtro.active {
+  background: var(--accent-primary);
+  color: white;
+  border-color: var(--accent-primary);
+}
+
+.catalogo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.producto-card {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.producto-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--accent-primary);
+}
+
+.producto-card-icon {
+  font-size: 2rem;
+  color: var(--accent-primary);
+  margin-bottom: 16px;
+}
+
+.producto-card-info h4 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  color: var(--text-primary);
+}
+
+.producto-card-autor {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.producto-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.producto-card-precio {
+  font-weight: 700;
+  color: var(--success);
+}

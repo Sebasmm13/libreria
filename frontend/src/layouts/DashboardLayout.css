@@ -1,0 +1,32 @@
+/* ============================================
+   Dashboard Layout Styles (BNP Style)
+   ============================================ */
+
+.dashboard-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+}
+
+.dashboard-main-container {
+  flex: 1;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Content */
+.dashboard-content {
+  flex: 1;
+  padding: 32px 24px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dashboard-content {
+    padding: 20px 16px;
+  }
+}
